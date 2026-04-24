@@ -1,0 +1,7 @@
+docker pull php:7.4.33-zts-alpine3.16
+
+docker pull ubuntu:noble-20260410
+
+FROM alpine:3.14
+RUN apk add --no-cache mysql-client
+ENTRYPOINT ["mysql"]
